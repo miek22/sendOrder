@@ -277,3 +277,5 @@ timestamp,orderNumber,vendor,status,detail
 2026-11-28T18:33:14.023Z,3001,TR-AU,001,sent,PO: 3001 | 1 item(s) | shopify_payments | SIG REQ
 2026-11-30T07:10:14.076Z,3004,TR-AU,001,error,ERROR | WHSE: 001 | HTTP: n/a | timeout of 30000ms exceeded
 2026-11-30T15:28:34.134Z,3004,TR-AU,001,sent,"PO: 3004 | 2 item(s) | shopify_payments, manual | SIG REQ"
+2026-12-01T16:46:29.457Z,3007,TR-AU,001,sent,PO: 3007 | 1 item(s) | shopify_payments
+2026-12-01T16:46:30.414Z,3005,TR-AU,001,sent,PO: 3005 | 1 item(s) | shopify_payments
