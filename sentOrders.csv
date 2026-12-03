@@ -281,3 +281,4 @@ timestamp,orderNumber,vendor,status,detail
 2026-12-01T16:46:30.414Z,3005,TR-AU,001,sent,PO: 3005 | 1 item(s) | shopify_payments
 2026-12-02T23:41:14.260Z,3008,KE-L,EMAIL,sent,1 item(s)
 2026-12-02T23:41:15.328Z,3006,TR-AU,001,sent,PO: 3006 | 2 item(s) | shopify_payments | SIG REQ
+2026-12-03T15:52:34.123Z,3009,TR-AU,001,sent,PO: 3009 | 1 item(s) | paypal
