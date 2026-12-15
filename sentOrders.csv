@@ -297,3 +297,4 @@ timestamp,orderNumber,vendor,status,detail
 2026-12-14T02:13:06.680Z,3023,TR-AU,021,sent,PO: 3023 | 1 item(s) | shopify_payments
 2026-12-14T02:13:07.382Z,3022,TR-AU,001,sent,PO: 3022 | 1 item(s) | shopify_payments
 2026-12-14T02:13:08.082Z,3021,TR-AU,001,sent,PO: 3021 | 1 item(s) | shopify_payments
+2026-12-15T05:38:52.007Z,3025,TR-AU,001,error,ERROR | WHSE: 001 | HTTP: n/a | timeout of 30000ms exceeded
